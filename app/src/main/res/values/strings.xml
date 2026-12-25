@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SolaX Monitor</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="history_day">Day</string>
+    <string name="history_month">Month</string>
+    <string name="history_year">Year</string>
+    <string name="history_previous">Previous period</string>
+    <string name="history_next">Next period</string>
+    <string name="history_go_today">Go to today</string>
+    <string name="history_go_month">Go to this month</string>
+    <string name="history_go_year">Go to this year</string>
+    <string name="history_empty">SolaX has no data for this period.</string>
+    <string name="history_no_series">No values to draw. Choose another series above.</string>
+    <string name="history_hint">Tap the chart, or drag sideways, to see exact values.</string>
+    <string name="history_show_values">Show values</string>
+    <string name="history_power_axis">Power in %1$s</string>
+    <string name="history_energy_axis">Energy in kWh</string>
+    <string name="history_percent_axis">Battery charge in %</string>
+    <string name="history_unit_watts" translatable="false">W</string>
+    <string name="history_unit_kilowatts" translatable="false">kW</string>
+    <string name="history_pv">PV</string>
+    <string name="history_load">Load</string>
+    <string name="history_battery">Battery</string>
+    <string name="history_grid">Grid</string>
+    <string name="history_production">Production (PV)</string>
+    <string name="history_import">Import</string>
+    <string name="history_export">Export</string>
+    <string name="history_charged">Charged</string>
+    <string name="history_discharged">Discharged</string>
+    <string name="history_load_legend">Load, calculated by the app</string>
+    <string name="history_battery_legend">Battery: above zero is charging, below zero is discharging</string>
+    <string name="history_grid_legend">Grid: above zero is export, below zero is import</string>
+    <string name="history_total">Total for this period</string>
+    <string name="history_load_note">SolaX does not count off-grid use, so the total can be too low.</string>
+    <string name="history_value">%1$s: %2$s</string>
+    <string name="history_value_direction">%1$s: %2$s, %3$s</string>
+    <string name="history_peak">%1$s, highest at %2$s</string>
+    <string name="history_chart_description">Chart for %1$s. %2$s</string>
+
+    <string name="metric_pv">PV power</string>
+    <string name="metric_battery_soc">Battery charge</string>
+    <string name="metric_load">Current load</string>
+    <string name="metric_grid">Grid</string>
+    <string name="metric_battery">Battery power</string>
+    <string name="metric_today">Yield today</string>
+    <string name="metric_calculated">Calculated</string>
+    <string name="value_none">—</string>
+    <string name="value_none_description">No data</string>
+    <string name="value_watts">%1$s W</string>
+    <string name="value_watts_spoken">%1$s watts</string>
+    <string name="value_kilowatts">%1$s kW</string>
+    <string name="value_kilowatts_spoken">%1$s kilowatts</string>
+    <string name="value_kilowatt_hours">%1$s kWh</string>
+    <string name="value_kilowatt_hours_spoken">%1$s kilowatt hours</string>
+    <string name="value_percent">%1$s%%</string>
+    <string name="value_percent_spoken">%1$s percent</string>
+
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">Discharging</string>
+    <string name="battery_idle">Idle</string>
+    <string name="grid_export">Export</string>
+    <string name="grid_import">Import</string>
+    <string name="grid_no_flow">No flow</string>
+    <string name="grid_off_grid">Off-grid</string>
+
+    <string name="mode_description">Inverter mode: %1$s</string>
+    <string name="mode_off_grid">Off-grid (EPS)</string>
+    <string name="mode_normal">Normal</string>
+    <string name="mode_eps_check">Checking EPS</string>
+    <string name="mode_waiting">Waiting</string>
+    <string name="mode_self_check">Self-check</string>
+    <string name="mode_fault">Fault</string>
+    <string name="mode_permanent_fault">Permanent fault</string>
+    <string name="mode_updating">Updating</string>
+    <string name="mode_idle">Inverter idle</string>
+    <string name="mode_standby">Standby</string>
+    <string name="mode_other">Other status</string>
+    <string name="mode_unknown">Mode unknown</string>
+
+    <string name="refresh">Refresh</string>
+    <string name="refreshing">Refreshing</string>
+    <string name="reading_first">Loading the first reading…</string>
+    <string name="reading_none">No reading yet. Tap Refresh to try again.</string>
+    <string name="reading_measured">Measured %1$s</string>
+    <string name="reading_old">Old reading, measured %1$s</string>
+    <string name="reading_time_unknown">Received %1$s. SolaX did not report when it was measured.</string>
+    <string name="rate_limited_until">The SolaX request limit has been reached. Refreshing resumes after %1$s.</string>
+    <string name="selection_needed">Choose the plant and inverter to show.</string>
+    <string name="selection_choose">Choose inverter</string>
+
+    <string name="picker_title">Plant and inverter</string>
+    <string name="picker_plants">Choose a plant</string>
+    <string name="picker_inverters">Choose an inverter</string>
+    <string name="picker_plants_empty">SolaX returned no plants for your application. Check in the developer portal that it is authorized for your plant.</string>
+    <string name="picker_inverters_empty">SolaX returned no inverters for this plant. Go back to choose another plant.</string>
+    <string name="picker_save_failed">Your choice could not be saved on this phone. Try again.</string>
+    <string name="plant_unnamed">Unnamed plant</string>
+    <string name="inverter_unnamed">Inverter</string>
+    <string name="inverter_label">%1$s, serial number ending in %2$s</string>
+
+    <string name="loading">Loading</string>
+    <string name="retry">Try again</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="setup_title">Connect to SolaX</string>
+    <string name="setup_replace_title">Replace credentials</string>
+    <string name="setup_intro">Copy the first three values from the SolaX developer portal.</string>
+    <string name="setup_replace_intro">Your current credentials stay in use until the new ones connect successfully.</string>
+    <string name="setup_storage">Your credentials are stored encrypted, on this phone only. They are sent only to SolaX. If you choose to keep app data when uninstalling, they stay on this phone.</string>
+    <string name="field_base_url">API Call URL</string>
+    <string name="field_base_url_help">On the My account page, at the top right of the portal.</string>
+    <string name="field_base_url_error">Enter the API Call URL from the My account page. It must start with https:// and end in solaxcloud.com.</string>
+    <string name="field_client_id">Client ID</string>
+    <string name="field_client_id_help">On the page of your application in the portal.</string>
+    <string name="field_client_secret">Client Secret</string>
+    <string name="field_plant_name">Plant name (optional)</string>
+    <string name="field_plant_name_help">As shown in the SolaX app. Type it if your account has several plants. If it is empty or does not match, you can choose from a list.</string>
+    <string name="field_client_secret_help">On the same page as the Client ID.</string>
+    <string name="show_client_secret">Show Client Secret</string>
+    <string name="hide_client_secret">Hide Client Secret</string>
+    <string name="connect">Connect</string>
+    <string name="done">Done</string>
+
+    <string name="status_connecting">Connecting to SolaX…</string>
+    <plurals name="status_connected">
+        <item quantity="one">Connection successful. %d plant found.</item>
+        <item quantity="other">Connection successful. %d plants found.</item>
+    </plurals>
+    <string name="error_not_configured">No credentials are saved on this phone. Enter them again.</string>
+    <string name="error_offline">Could not reach SolaX. Check your internet connection and try again.</string>
+    <string name="error_authentication">SolaX did not accept the credentials. Check the Client ID and Client Secret.</string>
+    <string name="error_permission">SolaX refused access. Check in the developer portal that your application is authorized for your plant.</string>
+    <string name="error_rate_limited">The SolaX request limit has been reached. Wait a while, then try again.</string>
+    <string name="error_server">SolaX is busy or has a problem. Try again later.</string>
+    <string name="error_unexpected">Something unexpected went wrong. Check the API Call URL and try again.</string>
+
+    <string name="settings_connection">Connection</string>
+    <string name="settings_test">Test connection</string>
+    <string name="settings_replace">Replace credentials</string>
+    <string name="settings_remove">Remove credentials</string>
+    <string name="settings_remove_title">Remove credentials?</string>
+    <string name="settings_remove_text">The app will disconnect from SolaX. To connect again, you will need to enter all three values. The audit log and your energy flow settings are kept.</string>
+    <string name="settings_remove_confirm">Remove</string>
+    <string name="settings_no_inverter">Not chosen yet</string>
+    <string name="settings_audit_summary">See, filter and export what the app has done</string>
+
+    <string name="audit_title">Audit log</string>
+    <string name="audit_export">Export CSV</string>
+    <string name="audit_export_help">The export contains every entry, whichever filter is selected.</string>
+    <string name="audit_export_file" translatable="false">solax-audit-log.csv</string>
+    <string name="audit_exported">Audit log exported.</string>
+    <string name="audit_export_failed">The audit log could not be exported. Try another location.</string>
+    <string name="audit_clear">Clear log</string>
+    <string name="audit_clear_title">Clear the audit log?</string>
+    <string name="audit_clear_text">All entries will be deleted permanently. One new entry will record that the log was cleared.</string>
+    <string name="audit_clear_confirm">Clear</string>
+    <string name="audit_empty">The audit log is empty.</string>
+    <string name="audit_no_match">No entries for this filter.</string>
+    <string name="audit_filter_all">All</string>
+
+    <string name="event_sign_in">Sign-in</string>
+    <string name="event_token_refresh">Token refresh</string>
+    <string name="event_credentials_saved">Credentials saved</string>
+    <string name="event_credentials_removed">Credentials removed</string>
+    <string name="event_settings_changed">Settings changed</string>
+    <string name="event_connection_test">Connection test</string>
+    <string name="event_api_error">SolaX error</string>
+    <string name="event_rate_limit">Request limit</string>
+    <string name="event_data_export">Data export</string>
+    <string name="event_log_cleared">Log cleared</string>
+
+    <string name="result_success">Success</string>
+    <string name="result_not_configured">Failed: no credentials saved</string>
+    <string name="result_offline">Failed: SolaX not reachable</string>
+    <string name="result_authentication">Failed: credentials not accepted</string>
+    <string name="result_permission">Failed: access refused</string>
+    <string name="result_rate_limited">Failed: request limit reached</string>
+    <string name="result_server">Failed: SolaX busy or unavailable</string>
+    <string name="result_unexpected">Failed: unexpected problem</string>
+
+    <string name="kept_title">Saved credentials found</string>
+    <string name="kept_text">Your SolaX credentials were kept on this phone when the app was uninstalled. Do you want to use them again?</string>
+    <string name="kept_use">Use saved credentials</string>
+    <string name="kept_enter_new">Enter new details</string>
+    <string name="backup_title">Back up credentials</string>
+    <string name="backup_text">Creates an encrypted file with your SolaX credentials. Choose a password of at least 12 characters. If you forget it, the file cannot be opened.</string>
+    <string name="backup_password">Backup password</string>
+    <string name="backup_password_repeat">Repeat the password</string>
+    <string name="backup_password_mismatch">The passwords are not the same.</string>
+    <string name="backup_choose_location">Choose location</string>
+    <string name="backup_file" translatable="false">solax-credentials.backup</string>
+    <string name="backup_saved">Backup saved. Keep the file and its password private.</string>
+    <string name="backup_failed">The backup could not be saved. Try another location.</string>
+    <string name="restore_title">Restore from backup file</string>
+    <string name="restore_text">Enter the password you chose for this backup.</string>
+    <string name="restore_confirm">Restore</string>
+    <string name="restore_failed">The backup could not be opened. Check the password and that you chose the right file.</string>
+    <string name="event_credentials_backed_up">Credentials backed up</string>
+    <string name="kept_delete">Delete saved credentials</string>
+    <string name="owner_check_title">Confirm it is you</string>
+    <string name="owner_check_text">Needed to back up your SolaX credentials</string>
+    <string name="owner_check_no_lock">Set up a screen lock on this phone first. Without one, anyone holding the phone could copy your credentials.</string>
+
+    <string name="value_kilowatt_peak">%1$s kWp</string>
+    <string name="value_kilowatt_peak_spoken">%1$s kilowatt peak</string>
+    <string name="value_volts">%1$s V</string>
+    <string name="value_volts_spoken">%1$s volts</string>
+    <string name="value_amps">%1$s A</string>
+    <string name="value_amps_spoken">%1$s amps</string>
+    <string name="value_hertz">%1$s Hz</string>
+    <string name="value_hertz_spoken">%1$s hertz</string>
+    <string name="value_celsius">%1$s °C</string>
+    <string name="value_celsius_spoken">%1$s degrees Celsius</string>
+
+    <string name="work_mode">Work mode</string>
+    <string name="work_mode_unknown">Not reported</string>
+    <string name="work_mode_self_use">Self Use</string>
+    <string name="work_mode_feed_in">Feed-in Priority</string>
+    <string name="work_mode_back_up">Back Up</string>
+    <string name="work_mode_time_of_use">Time of Use</string>
+    <string name="work_mode_force_time">Force Time Use</string>
+    <string name="work_mode_demand">Demand</string>
+    <string name="work_mode_constant">Constant Power</string>
+    <string name="work_mode_remote">Remote control</string>
+    <string name="work_mode_note">SolaX is only reporting the inverter status now, not the work mode. You can enter it yourself in Settings, under Energy flow and inverter.</string>
+
+    <string name="part_solar">Solar PV</string>
+    <string name="part_grid">Grid</string>
+    <string name="part_battery">Battery</string>
+    <string name="part_home">Home load</string>
+    <string name="part_inverter">Inverter</string>
+    <string name="part_open">Show details</string>
+
+    <string name="daily_title">Daily energy</string>
+    <string name="daily_solar">Solar produced</string>
+    <string name="daily_home">Home used</string>
+    <string name="daily_imported">Grid imported</string>
+    <string name="daily_exported">Grid exported</string>
+    <string name="daily_charged">Battery charged</string>
+    <string name="daily_discharged">Battery discharged</string>
+
+    <string name="detail_now">Now</string>
+    <string name="detail_energy">Energy</string>
+    <string name="detail_power">Power</string>
+    <string name="detail_direction">Direction</string>
+    <string name="detail_pv_size">Total PV capacity</string>
+    <string name="detail_pv_share">Power now, as a share of capacity</string>
+    <string name="detail_pv_inputs">PV inputs</string>
+    <string name="detail_solar_total">Produced in total</string>
+    <string name="detail_charge">Charge level</string>
+    <string name="detail_remaining">Remaining energy</string>
+    <string name="detail_temperature">Temperature</string>
+    <string name="detail_voltage">Voltage</string>
+    <string name="detail_current">Current</string>
+    <string name="detail_health">Battery health (SOH)</string>
+    <string name="detail_cycles">Charge cycles</string>
+    <string name="detail_charged_today">Charged today</string>
+    <string name="detail_discharged_today">Discharged today</string>
+    <string name="detail_charged_total">Charged in total</string>
+    <string name="detail_discharged_total">Discharged in total</string>
+    <string name="detail_battery_number">Battery %1$d</string>
+    <string name="detail_battery_missing">SolaX does not send the charging and discharging current limits or the highest and lowest cell temperature to outside apps. See them in the SolaX app.</string>
+    <string name="detail_frequency">Grid frequency</string>
+    <string name="detail_imported_today">Imported today</string>
+    <string name="detail_exported_today">Exported today</string>
+    <string name="detail_imported_total">Imported in total</string>
+    <string name="detail_exported_total">Exported in total</string>
+    <string name="detail_grid_off">The inverter is running off-grid, so there is no grid power now. Import, export, voltage and frequency appear here by themselves when the grid is connected.</string>
+    <string name="detail_load">Load, calculated by the app</string>
+    <string name="detail_used_today">Used today, calculated by the app</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_ac">AC (grid side)</string>
+    <string name="detail_eps">EPS (backup output)</string>
+    <string name="detail_eps_missing">SolaX sends only the EPS power for your inverter, not the voltage and current. See those in the SolaX app.</string>
+    <string name="ac_flow_output">Output</string>
+    <string name="ac_flow_input">Input</string>
+    <string name="table_input">%1$s, input</string>
+    <string name="table_volts">Voltage (V)</string>
+    <string name="table_amps">Current (A)</string>
+    <string name="table_watts">Power (W)</string>
+    <string name="table_mppt" translatable="false">MPPT%1$d</string>
+    <string name="table_phase" translatable="false">L%1$d</string>
+    <string name="table_phase_only" translatable="false">L</string>
+
+    <string name="detail_ac_off">The grid is off, so 0 is correct here. The voltage and current appear by themselves when AC IN and GRID are switched on.</string>
+    <string name="work_mode_owner">Work mode, set by you</string>
+    <string name="flow_title">Power flow now</string>
+    <string name="flow_path">%1$s → %2$s</string>
+    <string name="flow_none">No power is flowing at the moment.</string>
+    <string name="flow_unknown">The power flow cannot be calculated, because this reading is missing some values.</string>
+    <string name="flow_note">Calculated by the app from the solar, battery, grid and home values.</string>
+    <string name="flow_settings_title">Energy flow and inverter</string>
+    <string name="flow_settings_summary">Animation, update speed, and how your inverter is set</string>
+    <string name="flow_live">Live energy flow</string>
+    <string name="flow_live_text">Moves light along the lines, from where the power comes to where it goes. When off, still arrows show the direction.</string>
+    <string name="flow_check">Look for a new reading every</string>
+    <string name="flow_check_seconds">%1$d s</string>
+    <string name="flow_check_text">Your inverter sends SolaX a reading about every 5 minutes. When the next one is due, the app looks for it this often. In between, the light keeps moving with the last reading.</string>
+    <string name="own_title">Your inverter settings</string>
+    <string name="own_text">SolaX does not send these to the app, so you can note them here. This changes only what the app shows. It never changes your inverter.</string>
+    <string name="own_unset">Not set</string>
+    <string name="own_priority">Priority</string>
+    <string name="own_charge_source">Charge source</string>
+    <string name="own_back_to_grid">Back to grid SOC</string>
+    <string name="priority_battery">Battery First</string>
+    <string name="priority_load">Load First</string>
+    <string name="charge_pv_only">PV Only</string>
+    <string name="charge_pv_then_grid">PV Then Grid</string>
+    <string name="charge_pv_and_grid">PV And Grid</string>
+</resources>

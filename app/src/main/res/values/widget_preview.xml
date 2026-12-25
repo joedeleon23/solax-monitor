@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only for the previews in the widget picker. The colours are copies of Theme.kt, which XML cannot read. -->
+<resources>
+    <color name="widget_preview_panel">#F1F5F9</color>
+    <color name="widget_preview_border">#64748B</color>
+    <color name="widget_preview_card">#DCE5F1</color>
+    <color name="widget_preview_text">#0F172A</color>
+    <color name="widget_preview_muted">#475569</color>
+    <color name="widget_preview_solar">#92400E</color>
+    <color name="widget_preview_battery">#065F46</color>
+    <color name="widget_preview_load">#075985</color>
+
+    <style name="WidgetPreview" />
+
+    <style name="WidgetPreview.Panel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_preview_panel</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="WidgetPreview.Status">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:textColor">@color/widget_preview_battery</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="WidgetPreview.Card">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:background">@drawable/widget_preview_card</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">6dp</item>
+    </style>
+
+    <style name="WidgetPreview.Label">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/widget_preview_muted</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="WidgetPreview.Value">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/widget_preview_text</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

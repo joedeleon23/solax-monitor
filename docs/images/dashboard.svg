@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 716" width="360" height="716" font-family="Roboto, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">SolaX Monitor dashboard, drawn with invented values</title>
+  <desc id="d">Solar PV at the top sends 700 watts to the battery on the left and 450 watts to the home at the bottom. The grid on the right is off-grid.</desc>
+  <rect width="360" height="716" rx="28" fill="#0b1626"/>
+  <g fill="#e8eef7" font-size="13">
+    <text x="16" y="34">Jan 2, 2027</text><text x="16" y="52" fill="#a9b8cc">10:15 AM</text>
+    <rect x="118" y="24" width="124" height="32" rx="16" fill="#1d3352"/><text x="180" y="45" text-anchor="middle" font-weight="bold">Off-grid (EPS)</text>
+    <text x="344" y="34" text-anchor="end" fill="#a9b8cc">Work mode</text><text x="344" y="52" text-anchor="end">Self Use</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M200 192 L200 380" stroke="#ffb74d" opacity=".5"/>
+    <path d="M160 192 L160 270 Q160 286 144 286 L120 286" stroke="#ffb74d" opacity=".5"/>
+  </g>
+  <circle r="5" fill="#ffe0a8"><animateMotion dur="2.4s" repeatCount="indefinite" path="M200 192 L200 380"/></circle>
+  <circle r="5" fill="#ffe0a8"><animateMotion dur="2s" repeatCount="indefinite" path="M160 192 L160 270 Q160 286 144 286 L120 286"/></circle>
+  <g fill="#16263e" stroke-width="3">
+    <rect x="126" y="84" width="108" height="108" rx="24" stroke="#ffb74d"/>
+    <rect x="12" y="232" width="108" height="108" rx="24" stroke="#66bb6a"/>
+    <rect x="240" y="232" width="108" height="108" rx="24" stroke="#5b6b82"/>
+    <rect x="126" y="380" width="108" height="108" rx="24" stroke="#64b5f6"/>
+  </g>
+  <g text-anchor="middle" fill="#e8eef7" font-size="13">
+    <text x="180" y="118">Solar PV</text><text x="180" y="150" font-size="20" font-weight="bold" fill="#ffb74d">1.15 kW</text>
+    <text x="66" y="260">Battery</text><text x="66" y="282" font-weight="bold">80%</text><text x="66" y="306" font-size="20" font-weight="bold" fill="#66bb6a">700 W</text><text x="66" y="326" fill="#a9b8cc">Charging</text>
+    <text x="294" y="272">Grid</text><text x="294" y="300" font-size="18" font-weight="bold" fill="#a9b8cc">Off-grid</text>
+    <text x="180" y="412">Home load</text><text x="180" y="444" font-size="20" font-weight="bold" fill="#64b5f6">450 W</text><text x="180" y="466" fill="#a9b8cc">Calculated</text>
+  </g>
+  <rect x="12" y="504" width="336" height="56" rx="16" fill="#16263e"/>
+  <text x="28" y="538" fill="#e8eef7" font-size="15">Inverter</text><text x="332" y="538" text-anchor="end" fill="#a9b8cc" font-size="13">Tap a tile for details</text>
+  <rect x="12" y="572" width="336" height="128" rx="16" fill="#16263e"/>
+  <g fill="#e8eef7" font-size="15">
+    <text x="28" y="600" font-weight="bold">Power flow now</text>
+    <text x="28" y="630">Solar PV → Home load</text><text x="332" y="630" text-anchor="end">450 W</text>
+    <text x="28" y="658">Solar PV → Battery</text><text x="332" y="658" text-anchor="end">700 W</text>
+  </g>
+  <text x="28" y="684" fill="#a9b8cc" font-size="12">Calculated by the app</text>
+</svg>

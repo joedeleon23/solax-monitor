@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <LinearLayout style="@style/WidgetPreview.Card">
+        <TextView style="@style/WidgetPreview.Label" android:text="@string/metric_pv" />
+        <TextView
+            style="@style/WidgetPreview.Value"
+            android:text="@string/widget_preview_pv"
+            android:textColor="@color/widget_preview_solar" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/WidgetPreview.Card">
+        <TextView style="@style/WidgetPreview.Label" android:text="@string/widget_short_battery" />
+        <TextView
+            style="@style/WidgetPreview.Value"
+            android:text="@string/widget_preview_battery_soc"
+            android:textColor="@color/widget_preview_battery" />
+        <ProgressBar
+            style="@android:style/Widget.DeviceDefault.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:progress="84"
+            android:progressTint="@color/widget_preview_battery" />
+    </LinearLayout>
+</LinearLayout>

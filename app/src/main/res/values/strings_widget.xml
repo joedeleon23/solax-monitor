@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dashboard and widgets -->
+    <string name="metric_ac">AC power</string>
+    <string name="ac_output">Inverter output</string>
+    <string name="ac_input">Inverter input</string>
+    <!-- "PV1 2.5" on screen, "PV1 2.5 kilowatts" for TalkBack -->
+    <string name="pv_input">PV%1$d %2$s</string>
+    <string name="note_separator" translatable="false">" · "</string>
+
+    <!-- Widget picker -->
+    <string name="widget_large_name">SolaX large</string>
+    <string name="widget_large_description">PV, battery, load, grid, AC power and today\'s yield</string>
+    <string name="widget_medium_name">SolaX medium</string>
+    <string name="widget_medium_description">PV, battery, load and grid</string>
+    <string name="widget_small_name">SolaX small</string>
+    <string name="widget_small_description">PV power and battery charge</string>
+
+    <!-- Short labels for narrow cards -->
+    <string name="widget_title">SolaX</string>
+    <string name="widget_short_pv">PV</string>
+    <string name="widget_short_battery">Battery</string>
+    <string name="widget_short_load">Load</string>
+    <string name="widget_short_ac">AC</string>
+    <string name="widget_short_ac_input">AC input</string>
+    <string name="widget_short_today">Today</string>
+
+    <string name="widget_open">Open SolaX Monitor</string>
+    <string name="widget_connect">Open the app to connect</string>
+    <string name="widget_no_reading">No reading yet</string>
+    <string name="widget_old">Old: %1$s</string>
+    <string name="widget_received">Received %1$s</string>
+
+    <!-- Why the last refresh brought nothing new -->
+    <string name="widget_paused">Paused until %1$s</string>
+    <string name="widget_error_not_configured">Not connected</string>
+    <string name="widget_error_offline">Offline</string>
+    <string name="widget_error_authentication">Sign-in failed</string>
+    <string name="widget_error_permission">Access refused</string>
+    <string name="widget_error_server">SolaX busy</string>
+    <string name="widget_error_unexpected">Not updated</string>
+
+    <!-- Example values, only for the previews in the widget picker -->
+    <string name="widget_preview_status" translatable="false">Normal · 14:05</string>
+    <string name="widget_preview_pv" translatable="false">4.82 kW</string>
+    <string name="widget_preview_battery_soc" translatable="false">84%</string>
+    <string name="widget_preview_load" translatable="false">1.94 kW</string>
+    <string name="widget_preview_grid" translatable="false">1.48 kW</string>
+    <string name="widget_preview_battery" translatable="false">1.40 kW</string>
+    <string name="widget_preview_ac" translatable="false">3.42 kW</string>
+    <string name="widget_preview_today" translatable="false">26.4 kWh</string>
+</resources>
